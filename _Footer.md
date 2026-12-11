@@ -1,0 +1,1 @@
+[GitHub Repository](https://github.com/sb16-HRBank-team2-2/sb16-HRbank-team2-2) · [Issues](https://github.com/sb16-HRBank-team2-2/sb16-HRbank-team2-2/issues) · © 2026 sb16-HRBank-team2-2

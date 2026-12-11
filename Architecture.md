@@ -39,7 +39,8 @@ hr-bank의 도메인 모듈 구성, 데이터베이스 구조(ERD), 데이터 �
 ### 1-2. 모듈 의존 관계
 
 화살표는 "왼쪽 모듈이 오른쪽 모듈을 사용한다"는 뜻이다.
-<img width="1600" height="1600" alt="module-dependency-preview" src="https://github.com/user-attachments/assets/ac2f63eb-aac8-4aa6-9686-caa533574e89" />
+<img width="960" height="660" alt="module-dependency" src="https://github.com/user-attachments/assets/32348505-7dd3-4ad0-bb89-1c0fc47993d5" />
+
 
 
 

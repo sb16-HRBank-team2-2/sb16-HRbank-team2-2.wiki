@@ -201,7 +201,7 @@ hr-bank의 배치는 **직원 데이터 백업** 하나다. 전체 직원을 CSV
 
 ### 3-2. 전체 흐름
 
-<img width="2080" height="2320" alt="backup-flow" src="https://github.com/user-attachments/assets/1377c044-ab9b-4622-980b-a3b3ef39a226" />
+<img width="1980" height="2000" alt="backup-flow" src="https://github.com/user-attachments/assets/1377c044-ab9b-4622-980b-a3b3ef39a226" />
 
 
 ### 3-3. 단계별 설명

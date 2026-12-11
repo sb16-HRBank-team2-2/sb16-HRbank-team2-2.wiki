@@ -105,59 +105,8 @@ Entity (entity, entity/type) ── PostgreSQL
 
 ### 2-1. 관계도
 
-```
-┌─────────────────────────┐          ┌──────────────────────────────┐
-│ department              │          │ file_metadata                │
-├─────────────────────────┤          ├──────────────────────────────┤
-│ PK id            BIGINT │          │ PK id                 BIGINT │
-│ UK name    VARCHAR(100) │          │    file_name    VARCHAR(255) │
-│    description     (500)│          │    content_type VARCHAR(100) │
-│    established_date DATE│          │    size               BIGINT │
-│    created_at TIMESTAMPTZ│         │ UK storage_path VARCHAR(500) │
-│    updated_at TIMESTAMPTZ│         │    purpose       VARCHAR(20) │
-└────────────┬────────────┘          │    created_at    TIMESTAMPTZ │
-             │ 1                     └───────┬──────────────┬───────┘
-             │                               │ 1            │ 1
-             │ N                             │ 0..1         │ 0..1
-┌────────────┴────────────────────────┐      │              │
-│ employee                            │      │              │
-├─────────────────────────────────────┤      │              │
-│ PK id                        BIGINT │      │              │
-│    name                 VARCHAR(50) │      │              │
-│ UK email               VARCHAR(255) │      │              │
-│ UK employee_number      VARCHAR(30) │      │              │
-│ FK department_id             BIGINT │      │              │
-│    position             VARCHAR(50) │      │              │
-│    hire_date                   DATE │      │              │
-│    status               VARCHAR(20) │      │              │
-│ FK,UK profile_image_id       BIGINT ├──────┘              │
-│    resigned_at                 DATE │                     │
-│    created_at / updated_at          │                     │
-└─────────────────────────────────────┘                     │
-                                                            │
-┌─────────────────────────────────────┐   ┌─────────────────┴───────────┐
-│ change_log                          │   │ backup                      │
-├─────────────────────────────────────┤   ├─────────────────────────────┤
-│ PK id                        BIGINT │   │ PK id                BIGINT │
-│    type                 VARCHAR(20) │   │    worker       VARCHAR(45) │
-│    employee_number      VARCHAR(30) │   │    started_at   TIMESTAMPTZ │
-│    employee_name        VARCHAR(50) │   │    ended_at     TIMESTAMPTZ │
-│    memo                VARCHAR(500) │   │    status       VARCHAR(20) │
-│    ip_address           VARCHAR(45) │   │ FK,UK file_id        BIGINT │
-│    changed_at           TIMESTAMPTZ │   └─────────────────────────────┘
-└────────────┬────────────────────────┘
-             │ 1
-             │ N
-┌────────────┴────────────────────────┐
-│ change_log_diff                     │      시퀀스: employee_number_seq
-├─────────────────────────────────────┤      (사원번호 순번 발급)
-│ PK id                        BIGINT │
-│ FK change_log_id             BIGINT │
-│    property_name        VARCHAR(50) │
-│    before_value        VARCHAR(500) │
-│    after_value         VARCHAR(500) │
-└─────────────────────────────────────┘
-```
+<img width="1075" height="633" alt="image" src="https://github.com/user-attachments/assets/61b55c6e-2f7a-4fe5-ac30-51626d4c37c2" />
+
 
 `change_log.employee_number`는 외래 키가 아니다. 직원이 삭제돼도 이력이 남도록 값을 복사해 둔다.
 

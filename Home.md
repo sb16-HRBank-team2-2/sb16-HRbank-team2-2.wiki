@@ -13,3 +13,4 @@
 | [API Reference](API) | 엔드포인트 명세, 공통 응답 포맷 및 에러 코드 정의 |
 | [Department API Guide](Department-API-Guide) | 부서 API 코드 구조 설명 및 코드 리뷰 |
 | [Change_Log API Guide](Change_Log-API-Guide) | 직원 정보 수정 이력 관리 API 코드 구조 설명 및 코드 리뷰 |
+| [Backup API Guide](Backup-API-Guide) | 데이터 백업 관리 API 코드 구조 설명 및 코드 리뷰 |

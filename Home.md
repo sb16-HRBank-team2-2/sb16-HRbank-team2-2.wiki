@@ -11,6 +11,7 @@
 | [Tech Stack](Tech-Stack) | 기술 스택 선정 이유 및 Railway 배포 구성 |
 | [ADR](ADR) | 주요 아키텍처 결정 사항에 대한 기록 (Architecture Decision Records) |
 | [API Reference](API) | 엔드포인트 명세, 공통 응답 포맷 및 에러 코드 정의 |
+| [Employee API Guide](Employee-API-Guide) | 직원 관리 API 코드 구조 설명 및 코드 리뷰 |
 | [Department API Guide](Department-API-Guide) | 부서 API 코드 구조 설명 및 코드 리뷰 |
 | [Change_Log API Guide](Change_Log-API-Guide) | 직원 정보 수정 이력 관리 API 코드 구조 설명 및 코드 리뷰 |
 | [Backup API Guide](Backup-API-Guide) | 데이터 백업 관리 API 코드 구조 설명 및 코드 리뷰 |

@@ -15,3 +15,5 @@
 | [Department API Guide](Department-API-Guide) | 부서 API 코드 구조 설명 및 코드 리뷰 |
 | [Change_Log API Guide](Change_Log-API-Guide) | 직원 정보 수정 이력 관리 API 코드 구조 설명 및 코드 리뷰 |
 | [Backup API Guide](Backup-API-Guide) | 데이터 백업 관리 API 코드 구조 설명 및 코드 리뷰 |
+| [Dashboard API Guide](Dashboard-API-Guide) | 대시보드 카드별 집계 기준과 직원 수 추이 계산 |
+| [File API Guide](File-API-Guide) | 프로필·백업 파일 저장, 트랜잭션에 따른 파일 정리와 다운로드 |
